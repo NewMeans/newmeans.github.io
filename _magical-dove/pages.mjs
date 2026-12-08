@@ -79,7 +79,7 @@ const UI = {
     noticesAbout: '이용약관, 확률과 상품 구성, 개인정보 처리방침의 변경과 서비스 종료 안내',
     empty: '공지 없음',
     supportTitle: (g) => `${g} 문의`, contact: '문의 메일', docs: '약관과 정책',
-    meta: /^(시행일|기준일):/,
+    meta: /^(시행일|기준일|적용 버전):/,
   },
   en: {
     self: 'English', skip: 'Skip to content', home: 'NewMeans home', support: 'Support', notices: 'Notices', toc: 'Contents', table: 'Table',
@@ -90,7 +90,7 @@ const UI = {
     noticesAbout: 'Changes to the Terms of Service, item odds and contents, and the Privacy Policy, and notice of the end of the service',
     empty: 'No notices',
     supportTitle: (g) => `${g} Support`, contact: 'Email', docs: 'Terms and policies',
-    meta: /^(Effective date|Reference date):/,
+    meta: /^(Effective date|Reference date|Game version):/,
     translated: (href) => `English translation of the Korean original (<a href="${href}" hreflang="ko" lang="ko">한국어</a>). If the two differ, the Korean original applies.`,
   },
 };
