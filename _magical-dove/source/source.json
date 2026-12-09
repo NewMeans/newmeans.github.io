@@ -1,9 +1,9 @@
 {
-  "ref": "origin/dev/privacy-policy-1-6",
-  "commit": "199b6be0642cb865c49f9b64d262e08680402396",
+  "ref": "origin/dev/refund-policy-1-1",
+  "commit": "71fb229f7313f854fdfb7c5450f31cc75f767c91",
   "files": {
     "terms-of-service.md": "012962639857f3db34abacc7964f7327350341a9",
     "privacy-policy.md": "ba47416d75aa7ac65f4dc38af414eb679fbeb927",
-    "refund-policy.md": "68e11f5828cad6b3594076571b9fc6bccf2899ed"
+    "refund-policy.md": "bda9a918e1d6978b00d17b48e20fb85cdc634479"
   }
 }
