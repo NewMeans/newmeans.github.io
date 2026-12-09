@@ -1,9 +1,9 @@
 {
-  "ref": "origin/dev/appsflyer-meta-phase2",
-  "commit": "d720ba840358805671f8ba65e6fa6a3714d34f3a",
+  "ref": "origin/dev/ranking-share-guide",
+  "commit": "a4a12830967fda4982fa5f9e1ebeac97f86100c1",
   "files": {
     "terms-of-service.md": "012962639857f3db34abacc7964f7327350341a9",
-    "privacy-policy.md": "41eb285d98e05d4f8be3f525f96df53cdec56887",
+    "privacy-policy.md": "87539bd2715e4ea81cec8169aa38979ffa5d30ac",
     "refund-policy.md": "68e11f5828cad6b3594076571b9fc6bccf2899ed"
   }
 }
