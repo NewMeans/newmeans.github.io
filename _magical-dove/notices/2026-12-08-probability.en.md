@@ -9,6 +9,6 @@ What changed: The random item odds page was updated to match how game version 1.
 - Card merge, dice: the hand weights changed from 1 to 0.5 for Two Pair and from 1.5 to 0.8 for Three of a Kind, and the completion multiplier now applies only when completing One Pair (before, from One Pair to Full House). Cards in Storage can now be rolled with dice too. The first guided merge and first guided roll of a new account follow their own rules.
 - Special Shop (특별 상점): for 7 days after your first card merge, you can buy an S, SS, SSS, X and XX card at Steps 1–5, 1 card each. The rank and suit are one of 52 kinds at equal odds.
 - Daily Card 1, 2, 3 and the Step-up Card Pack are no longer sold and were taken off the list.
-- Clean-up: the odds tables for example decks were replaced by the calculation rules, and the pet and prop draws were cut to one line (the pet is always the D-grade Rabbit in a Hat (모자 속 토끼) and the prop the D-grade Silk Hanky (실크 손수건), as before). The check-in rewards, where pet eggs come from and the joker level details were taken out.
+- Page structure: the odds tables for example decks were replaced by the calculation rules, and the pet and prop draws were cut to one line (the pet is always the D-grade Rabbit in a Hat (모자 속 토끼) and the prop the D-grade Silk Hanky (실크 손수건), as before). The check-in rewards, where pet eggs come from and the joker level details were taken out.
 
 Full text: {{웹사이트}}/en/probability
