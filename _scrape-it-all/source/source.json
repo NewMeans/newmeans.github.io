@@ -1,0 +1,12 @@
+{
+  "ref": "origin/dev/clean-whole-map",
+  "commit": "640969c9737e1f09b4ccbc0d951a1c37fe61b10c",
+  "files": {
+    "terms-of-service.md": "6b16723677a0ac4a44d7057adcd3dceed078a008",
+    "terms-of-service.en.md": "2f3a7e0bbb5cc80dd800f1d3c6c16946dba0fbce",
+    "privacy-policy.md": "3af1d178d5ac4bb0b24c69fdef11df26eaefe097",
+    "privacy-policy.en.md": "8304fc7d66411e5b8804bc87f60b2d1e77c33b98",
+    "refund-policy.md": "fc01e2e53cccad54391a7501989494951eddbc66",
+    "refund-policy.en.md": "b97d32f7d77ff7f98dc31455005fc6893179e282"
+  }
+}
