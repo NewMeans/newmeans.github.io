@@ -22,7 +22,9 @@
 - `assets/shop/` — 게임 상점 스프라이트와 `catalog.json` (Typer 프로젝트에서 읽기 전용으로 복사)
 - `Typer/`, `insta/` — 앱스토어 / 인스타그램 리디렉트
 - `MagicalDove/` — 게임 「매지컬 비둘기」의 약관, 처리방침, 환불, 확률, 공지, 문의 페이지와 그 영어판(`MagicalDove/en/`). 아래 '매지컬 비둘기 스토어 페이지'
-- `_magical-dove/` — 위 페이지를 만드는 도구, 설정, 원문 사본과 영어 번역, 공지 원고(이름이 `_`로 시작해 게시되지 않음)
+- `_magical-dove/` — 위 페이지를 만드는 명령, 설정, 원문 사본과 영어 번역, 공지 원고(이름이 `_`로 시작해 게시되지 않음)
+- `ScrapeItAll/`, `_scrape-it-all/` — 게임 「Scrape It All」의 약관, 처리방침, 환불, 공지, 문의 페이지와 그것을 만드는 명령, 설정, 원고. 아래 'Scrape It All 스토어 페이지'
+- `_store-pages/pages.mjs` — 두 게임의 페이지를 만드는 공용 도구. 게임마다 `_<게임>/pages.mjs`가 불러 쓴다. 고치면 두 게임의 `check`를 모두 돌린다
 
 ## 계획 문서
 
@@ -147,6 +149,24 @@ If you do not express your refusal by the effective date, you are deemed to have
 
 올릴 것: 이용약관 변경(적용일, 바꾼 내용, 바꾼 이유, 거부하지 않으면 동의로 본다는 점), 확률이나 상품 구성 변경, 개인정보 처리방침 변경, 서비스 종료 안내.
 기간은 위 '개정' 4번. 지난 공지는 지우지 않고 남겨 둔다.
+
+## Scrape It All 스토어 페이지
+
+매지컬 비둘기와 같은 도구(`_store-pages/`)로 만들고, 만들기와 검사, 개정, 공지 올리는 법도 위와 같다. 명령의 `_magical-dove`와
+주소의 `MagicalDove`를 `_scrape-it-all`과 `ScrapeItAll`로 바꿔 읽는다. 다른 것만 적는다.
+
+- 기준 주소 `{사이트}`: `https://newmeans.dev/ScrapeItAll`. 게임 저장소의 `ids.json`에 있는 `site`와 같은 값이다(끝에 `/` 없이, 대소문자 그대로).
+- 페이지: `/terms`, `/privacy`, `/refund`, `/support`, `/notices`와 그 영어판 `/en/…`. 게임이 이 이름으로 여니 바꾸지 않는다. 확률형 상품이 없어 `/probability`는 없다.
+- 원문: 게임 저장소 `NewMeans/Scrape-It-All`의 `docs/store/policy/`(비공개). **영어 번역도 게임 저장소에 있다**(`<문서>.en.md`). 한국어와 영어 모두 이 저장소에서 고치지 않고, 게임 저장소에서 고친 뒤 다시 가져온다.
+- 가져오기: `git -C ../Sweep-It-All fetch origin` 뒤 `node _scrape-it-all/pages.mjs sync --ref origin/main`(병합 전이면 그 브랜치). 저장소의 로컬 폴더 이름이 다르면 `--repo <폴더>`를 더한다. 한국어와 영어를 함께 `_scrape-it-all/source/<문서>/<버전>.md`, `<버전>.en.md`에 쓴다.
+- 시행일: `_scrape-it-all/config.json`의 `values.시행일`(`YYYY-MM-DD`). `null`이면 `check`와 `build`가 실패하고 페이지를 만들지 않는다.
+- 모양: `ScrapeItAll/doc.css`는 `MagicalDove/doc.css`를 옮긴 것이다. 함께 바꿀 것은 두 파일을 같이 고친다.
+
+```bash
+node _scrape-it-all/pages.mjs serve --draft   # http://localhost:8765/ScrapeItAll/support. 시행일이 비어 있어도 볼 수 있음
+node _scrape-it-all/pages.mjs build
+node _scrape-it-all/pages.mjs check           # PR과 main 푸시 때 .github/workflows/scrape-it-all-pages.yml에서도 돎
+```
 
 ## 저장소 규칙
 

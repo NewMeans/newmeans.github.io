@@ -7,12 +7,14 @@ on:
   pull_request:
     paths:
       - '_magical-dove/**'
+      - '_store-pages/**'
       - 'MagicalDove/**'
       - '.github/workflows/magical-dove-pages.yml'
   push:
     branches: [main]
     paths:
       - '_magical-dove/**'
+      - '_store-pages/**'
       - 'MagicalDove/**'
       - '.github/workflows/magical-dove-pages.yml'
 
