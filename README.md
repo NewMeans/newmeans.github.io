@@ -24,7 +24,8 @@
 - `MagicalDove/` — 게임 「매지컬 비둘기」의 약관, 처리방침, 환불, 확률, 공지, 문의 페이지와 그 영어판(`MagicalDove/en/`). 아래 '매지컬 비둘기 스토어 페이지'
 - `_magical-dove/` — 위 페이지를 만드는 명령, 설정, 원문 사본과 영어 번역, 공지 원고(이름이 `_`로 시작해 게시되지 않음)
 - `ScrapeItAll/`, `_scrape-it-all/` — 게임 「Scrape It All」의 약관, 처리방침, 환불, 공지, 문의 페이지와 그것을 만드는 명령, 설정, 원고. 아래 'Scrape It All 스토어 페이지'
-- `_store-pages/pages.mjs` — 두 게임의 페이지를 만드는 공용 도구. 게임마다 `_<게임>/pages.mjs`가 불러 쓴다. 고치면 두 게임의 `check`를 모두 돌린다
+- `KeycapSquash/`, `_keycap-squash/` — 게임 「Keycap Squash」의 약관, 처리방침, 환불, 확률, 공지, 문의 페이지와 그것을 만드는 명령, 설정, 원고. 아래 'Keycap Squash 스토어 페이지'
+- `_store-pages/pages.mjs` — 세 게임의 페이지를 만드는 공용 도구. 게임마다 `_<게임>/pages.mjs`가 불러 쓴다. 고치면 세 게임의 `check`를 모두 돌린다
 
 ## 계획 문서
 
@@ -167,6 +168,17 @@ node _scrape-it-all/pages.mjs serve --draft   # http://localhost:8765/ScrapeItAl
 node _scrape-it-all/pages.mjs build
 node _scrape-it-all/pages.mjs check           # PR과 main 푸시 때 .github/workflows/scrape-it-all-pages.yml에서도 돎
 ```
+
+## Keycap Squash 스토어 페이지
+
+위의 두 게임과 같은 도구(`_store-pages/`)로 만들고, 만들기와 검사, 개정, 공지 올리는 법도 같다. 명령은 `_keycap-squash`, 폴더는 `KeycapSquash`다. 다른 것만 적는다.
+
+- 기준 주소 `{사이트}`: `https://newmeans.dev/KeycapSquash`. 게임 저장소의 `ids.json`에 있는 `site`와 같은 값이다(끝에 `/` 없이, 대소문자 그대로).
+- 페이지: `/terms`, `/privacy`, `/refund`, `/probability`, `/support`, `/notices`와 그 영어판 `/en/…`
+- 원문: 지금은 한국어와 영어 모두 이 저장소의 `_keycap-squash/source/`에만 있다. 게임 저장소의 `docs/store/policy/`에 옮긴 뒤부터 `sync`로 가져온다.
+- 한국어를 고치면 영어에도 옮기고, 영어 파일의 첫 줄을 `check`가 알려 주는 줄로 바꾼다.
+- 확률: 게임에서 팩의 구성이나 아티산의 종류, 등급, 레벨에 필요한 수를 바꾸면 확률 페이지도 새 버전으로 고친다.
+- 모양: `KeycapSquash/doc.css`는 다른 게임의 `doc.css`를 옮긴 것이다. 함께 바꿀 것은 세 파일을 같이 고친다.
 
 ## 저장소 규칙
 
