@@ -1,9 +1,9 @@
 {
-  "ref": "origin/dev/refund-policy-1-1",
-  "commit": "71fb229f7313f854fdfb7c5450f31cc75f767c91",
+  "ref": "origin/dev/marketing-consent-dialog-plan",
+  "commit": "03c508335d61f9747beb1e4d52d09adcc30fbd9e",
   "files": {
-    "terms-of-service.md": "012962639857f3db34abacc7964f7327350341a9",
-    "privacy-policy.md": "ba47416d75aa7ac65f4dc38af414eb679fbeb927",
+    "terms-of-service.md": "0c67c2e5b2d85eb8a25a011c0c6eba598591c373",
+    "privacy-policy.md": "c62a2904cfe42b3fcffb4bef1afc45dac6fc17ed",
     "refund-policy.md": "bda9a918e1d6978b00d17b48e20fb85cdc634479"
   }
 }
